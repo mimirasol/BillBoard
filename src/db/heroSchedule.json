@@ -1,0 +1,11 @@
+[
+  { "date": "2026-07-16", "adId": "hero-nova", "brandId": "brand-nova", "businessName": "NOVA Sneakers", "productName": "Hyper-Green Drop" },
+  { "date": "2026-07-17", "adId": "hero-nova", "brandId": "brand-nova", "businessName": "NOVA Sneakers", "productName": "Hyper-Green Drop" },
+  { "date": "2026-07-18", "adId": "hero-nova", "brandId": "brand-nova", "businessName": "NOVA Sneakers", "productName": "Hyper-Green Drop" },
+  { "date": "2026-07-19", "adId": "hero-nova", "brandId": "brand-nova", "businessName": "NOVA Sneakers", "productName": "Hyper-Green Drop" },
+  { "date": "2026-07-20", "adId": "hero-nova", "brandId": "brand-nova", "businessName": "NOVA Sneakers", "productName": "Hyper-Green Drop" },
+  { "date": "2026-07-21", "adId": "hero-byte", "brandId": "brand-byte", "businessName": "BYTE Audio", "productName": "Spatial Headphones" },
+  { "date": "2026-07-22", "adId": "hero-byte", "brandId": "brand-byte", "businessName": "BYTE Audio", "productName": "Spatial Headphones" },
+  { "date": "2026-07-23", "adId": "hero-glow", "brandId": "brand-glow", "businessName": "GLOW Ritual", "productName": "Glow Serum Ritual" },
+  { "date": "2026-07-24", "adId": "hero-glow", "brandId": "brand-glow", "businessName": "GLOW Ritual", "productName": "Glow Serum Ritual" }
+]

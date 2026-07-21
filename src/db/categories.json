@@ -1,0 +1,9 @@
+[
+  { "id": "cat-food", "name": "Food", "emoji": "🍔", "adCount": 3 },
+  { "id": "cat-fashion", "name": "Fashion", "emoji": "👟", "adCount": 3 },
+  { "id": "cat-tech", "name": "Tech", "emoji": "🎧", "adCount": 2 },
+  { "id": "cat-beauty", "name": "Beauty", "emoji": "💄", "adCount": 2 },
+  { "id": "cat-travel", "name": "Travel", "emoji": "✈️", "adCount": 1 },
+  { "id": "cat-fitness", "name": "Fitness", "emoji": "🏋️", "adCount": 1 },
+  { "id": "cat-home", "name": "Home", "emoji": "🪴", "adCount": 1 }
+]

@@ -1,0 +1,23 @@
+{
+  "revenueByMonth": [
+    { "month": "Feb", "revenue": 4200 },
+    { "month": "Mar", "revenue": 6100 },
+    { "month": "Apr", "revenue": 5400 },
+    { "month": "May", "revenue": 8300 },
+    { "month": "Jun", "revenue": 9600 },
+    { "month": "Jul", "revenue": 13130 }
+  ],
+  "impressionsByMonth": [
+    { "month": "Feb", "impressions": 82000 },
+    { "month": "Mar", "impressions": 96000 },
+    { "month": "Apr", "impressions": 88000 },
+    { "month": "May", "impressions": 121000 },
+    { "month": "Jun", "impressions": 143000 },
+    { "month": "Jul", "impressions": 168600 }
+  ],
+  "totals": {
+    "impressions": 698600,
+    "clicks": 6800,
+    "bookmarks": 4890
+  }
+}
